@@ -1,4 +1,4 @@
-### Now with WhyWebs.Com New Version of Drupal 7.41 with all modules and libraries, all what you need is to download & install.. to keep your website up to date, keep checking our new versions 
+### Now with WhyWebs.Com New Version of Drupal 7.x with all modules and libraries, all what you need is to download & install.. to keep your website up to date, keep checking our new versions 
 
 ### At the installation level you need to pick whywebs.com profile, which will install the most important 65 modules you need with all their libraries.
 
