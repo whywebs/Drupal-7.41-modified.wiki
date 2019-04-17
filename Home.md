@@ -1,14 +1,8 @@
-### Now with WhyWebs.Com New Version of Drupal 7.41 with all modules and libraries, no need to worry for any website, all what you need is to download install and that's it enjoy it .. to keep your website up to date be sure that you download our version by GitHub.com 
+### Now with WhyWebs.Com New Version of Drupal 7.41 with all modules and libraries, all what you need is to download & install.. to keep your website up to date, keep checking our new versions 
 
-### At the installation level you need to pick whywebs.com profile, which will install the most important 65 module you need with all their libraries.
+### At the installation level you need to pick whywebs.com profile, which will install the most important 65 modules you need with all their libraries.
 
 ###  
-
-
-
-
-
-
 
 
 ### Modules and libraries that included:
@@ -126,14 +120,14 @@
 ### video-js
 ### whizzywig
 
-### To downlaod this version click here From the Source Whywebs.com
+### To download this version click here From the Source Whywebs.com
 
 
 ### or By getting up to date version by Whywebs on GitHub  Click Here
 
 ###  
 
-### Don't forget to do the one click module "WhyWebs.com Module" to make all modules work without checking all the boxes for them
+### Don't forget to do the one-click module "WhyWebs.com Module" to make all modules work without checking all the boxes for them
 
 
 
